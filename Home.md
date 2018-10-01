@@ -457,6 +457,7 @@ Star Pattern Exercises:
 	*****
 	*****
 	*****
+
 	String square(int num){
         String stars = "";
         for (int i = 0; i < num; i ++){
