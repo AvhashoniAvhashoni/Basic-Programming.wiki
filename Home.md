@@ -453,7 +453,7 @@ Star Pattern Exercises:
 
 1.Square Star Pattern
 
-	String square(int num){
+String square(int num){
         String stars = "";
         for (int i = 0; i < num; i ++){
             for (int j = 0; j < 5; j++) {
@@ -494,6 +494,143 @@ Star Pattern Exercises:
                 }
             }
             stars = stars + "\n";
+        }
+        return stars;
+    }
+
+4.Rhombus Star Pattern
+
+	String rhombus(int num){
+        String stars = "";
+        int num2 = num;
+        for (int i = 1; i <= num; i++){
+            for (int k = 1; k < num2; k++){
+                stars = stars + " ";
+            }
+            num2--;
+                    
+            for (int j = 1; j <= num; j++){
+                stars += "*";
+            }
+            stars += "\n";
+        }
+        return stars;
+    }
+
+5.Hollow Rhombus Star Pattern
+
+	String hollowRhombus(int num){
+        String stars = "";
+        int num2 = num;
+        for (int i = 1; i <= num; i++){
+            for (int j = 1; j <= num2; j++){
+                stars += " ";
+                
+            }
+            num2--;
+            
+            for (int j = 1; j <= num; j++) {
+                if (i == 1 || i == num || j == 1 || j == num){
+                    stars += "*";
+                } else {
+                    stars += " ";
+                }
+            }
+            stars += "\n";
+        }
+        
+        return stars;
+    }
+
+6.Mirrored Rhombus Star Pattern
+
+	String mirroredRhombus(int num){
+        String stars = "";
+        int num2 = 0;
+        for (int i = 1; i <= num; i++){
+            for (int k = 1; k <= num2; k++){
+                stars += " ";
+            }
+            num2++;
+                    
+            for (int j = 1; j <= num; j++){
+                stars += "*";
+            }
+            stars += "\n";
+        }
+        return stars;
+    }
+
+7.Hollow Mirrored Rhombus Star Pattern
+	*****
+	 *   *
+	  *   *
+	   *   *
+	    *****
+	String hollowMirroredRhombus(int num) {
+        String stars = "";
+        int num2 = 0;
+        for (int i = 1; i <= num; i++){
+            for (int k = 1; k <= num2; k++){
+                stars += " ";
+            }
+            num2++;
+            for (int j = 1; j <= num; j++){
+                if (i == num || i == 1 || j == 1 || j == num)
+                    stars += "*";
+                else
+                    stars += " ";
+            }
+            stars += "\n";
+        }
+        return stars;
+    }
+
+8.Right Triangle Star Pattern
+
+	String rightAngle(int num) {
+        String stars = "";
+        for (int i = 1; i <= num; i++) {
+            for (int j = 1; j <= i; j++){
+                stars += "*";
+            }
+            stars += "\n";
+        }
+        return stars;
+    }
+
+9.Hollow Right Triangle Star Pattern
+
+	String hollowRightAngle(int num) {
+        String stars = "";
+        for (int i = 1; i <= num; i++) {
+            for (int j = 1; j <= i; j++){
+                if (j == 1 || j == num || i == num || j == i)
+                    stars += "*";
+                else
+                    stars += " ";
+            }
+            stars += "\n";
+        }
+        return stars;
+    }
+
+10.Mirrored Right Triangle Star Pattern
+
+	String mirroredRightAngle(int num) {
+        String stars = "";
+        int num2 = num;
+        for (int i = 1; i <= num; i++){
+            for (int j = 1; j < num2; j++) {
+                stars += " ";
+            }
+            num2--;
+            
+            for (int j = 1; j <= i; j++) {
+                stars += "*";
+            }
+            
+            stars += "\n";
         }
         return stars;
     }
