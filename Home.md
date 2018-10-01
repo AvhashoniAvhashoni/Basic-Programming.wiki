@@ -145,7 +145,7 @@ Iteration Exercises:
 		}
         return largest;
     }
-===================================================================================
+
 2.Find second largest number from an array of numbers
 
 	int findSecLarge(int arr[]){
@@ -162,7 +162,7 @@ Iteration Exercises:
         }
         return secLarge;
     }
-===================================================================================
+
 3.Find if a number is present in an array of numbers
 
 	String itsPresent(int num, int arr[]){
@@ -177,7 +177,7 @@ Iteration Exercises:
         }
         return itsPres;
     }
-===================================================================================
+
 4.Find number of occurrences of a number in an array of numbers
 
 	int occurrence(int num, int arr[]){
@@ -189,7 +189,7 @@ Iteration Exercises:
 		}
         return count;
     }
-===================================================================================
+
 5.Find the number in an array of numbers with maximum occurrences
 
 	int maxOccur(int arr[]){
@@ -210,7 +210,7 @@ Iteration Exercises:
         
         return num;
     }
-===================================================================================
+
 6.Find number of spaces in a sentence
 
 	int numSpaces(String sentence){
@@ -222,7 +222,7 @@ Iteration Exercises:
 		}
         return numSpace;
     }
-===================================================================================
+
 7.Find number of words in a sentence
 
 	int numWords(String sentence){
@@ -238,7 +238,7 @@ Iteration Exercises:
         }
         return numWords;
     }
-===================================================================================
+
 8.Replace all spaces in a sentence with underscore
 
 	String replaceStr(String sentence){
@@ -257,7 +257,7 @@ Iteration Exercises:
         }
         return sentence;
     }
-===================================================================================
+
 9.Sort an array of numbers in ascending order
 	
 	int[] sortArr(int arr[]){
@@ -273,7 +273,7 @@ Iteration Exercises:
         }
         return arr;
     }
-===================================================================================
+
 10.Find all even numbers from an array of numbers
 
 	void evenNum(int arr[]){
@@ -283,7 +283,7 @@ Iteration Exercises:
             }
         }
     }
-===================================================================================
+
 11.Generate fibonacci series from 1 to N
 
 	void fibonacci(int num){
@@ -295,7 +295,7 @@ Iteration Exercises:
             num1 = num3;
         }
     }
-===================================================================================
+
 12.Reverse a string
 
 	String reverseStr(String str){
@@ -305,7 +305,7 @@ Iteration Exercises:
         }
         return revStr;
     }
-===================================================================================
+
 13.Convert numeric string value to number like "1234" -> 1234
 
 	int convertStr(String numStr){
@@ -349,7 +349,6 @@ Iteration Exercises:
         return num / 10;
     }
 	
-===================================================================================
 14.Find the maximum difference between two consecutive items in an array of numbers
 
 	iint maxDiff(int arr[]){
@@ -361,7 +360,7 @@ Iteration Exercises:
         }
         return max;
     }
-===================================================================================
+
 15.Count number of digits in a number
 	
 	int countDigits(int num){
@@ -372,7 +371,7 @@ Iteration Exercises:
         } 
         return count;
     }
-===================================================================================
+
 16.Calculate sum of digits in a number
 
 	int sumDigits(int num){
@@ -384,7 +383,7 @@ Iteration Exercises:
         }
         return sum;
     }
-===================================================================================
+
 17.Find sum of all odd numbers between 1 to N
 
 	int sumOdd(int num){
@@ -396,7 +395,7 @@ Iteration Exercises:
         }
         return sum;
     }
-===================================================================================
+
 18.Swap first & last digit of a number
 
 	int swapNum(int num){
@@ -417,7 +416,7 @@ Iteration Exercises:
         num = num*10 + arr[arr.length-1];
         return num;
     }
-===================================================================================
+
 19.Check if an alphabet is vowel or consonant
 	
 	String checkLetter(char letter){
@@ -437,7 +436,7 @@ Iteration Exercises:
 			return "consonant";
 	}
     }
-===================================================================================
+
 20.Reverse a number
 	
 	int reverseNum(int num){
@@ -448,6 +447,8 @@ Iteration Exercises:
         }
         return revNum;
     }
-===================================================================================
+
+
 Star Pattern Exercises:
-===================================================================================
+
+
