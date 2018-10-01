@@ -469,11 +469,7 @@ Star Pattern Exercises:
     }
 
 2.Hollow Square Star Pattern
-	*****
-	*   *
-	*   *
-	*   *
-	*****
+
 	String hollowSquare(int num){
         String stars = "";
         for (int i = 1; i <= num; i++){
@@ -490,11 +486,7 @@ Star Pattern Exercises:
     }
 
 3.Hollow Square Star Pattern with Diagonal
-	*****
-	** **
-	* * *
-	** **
-	*****
+
 	String diagonalSquare(int num){
         String stars = "";
         for (int i = 1; i <= num; i++){
