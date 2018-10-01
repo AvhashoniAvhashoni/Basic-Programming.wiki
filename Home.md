@@ -452,11 +452,6 @@ Iteration Exercises:
 Star Pattern Exercises:
 
 1.Square Star Pattern
-	*****
-	*****
-	*****
-	*****
-	*****
 
 	String square(int num){
         String stars = "";
