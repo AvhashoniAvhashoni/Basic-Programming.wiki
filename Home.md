@@ -453,7 +453,7 @@ Star Pattern Exercises:
 
 1.Square Star Pattern
 
-String square(int num){
+	String square(int num){
         String stars = "";
         for (int i = 0; i < num; i ++){
             for (int j = 0; j < 5; j++) {
@@ -463,7 +463,6 @@ String square(int num){
         }
         return stars;
     }
-
 2.Hollow Square Star Pattern
 
 	String hollowSquare(int num){
