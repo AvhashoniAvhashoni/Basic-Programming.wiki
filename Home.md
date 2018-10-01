@@ -451,4 +451,61 @@ Iteration Exercises:
 
 Star Pattern Exercises:
 
+1.Square Star Pattern
+	*****
+	*****
+	*****
+	*****
+	*****
+	String square(int num){
+        String stars = "";
+        for (int i = 0; i < num; i ++){
+            for (int j = 0; j < 5; j++) {
+                stars = stars + "*";
+            }
+            stars = stars + "\n";
+        }
+        return stars;
+    }
 
+2.Hollow Square Star Pattern
+	*****
+	*   *
+	*   *
+	*   *
+	*****
+	String hollowSquare(int num){
+        String stars = "";
+        for (int i = 1; i <= num; i++){
+            for (int j = 1; j <= num; j++) {
+                if (i == 1 || i == num || j == 1 || j == num){
+                    stars = stars + "*";
+                } else {
+                    stars = stars + " ";
+                }
+            }
+            stars = stars + "\n";
+        }
+        return stars;
+    }
+
+3.Hollow Square Star Pattern with Diagonal
+	*****
+	** **
+	* * *
+	** **
+	*****
+	String diagonalSquare(int num){
+        String stars = "";
+        for (int i = 1; i <= num; i++){
+            for (int j = 1; j <= num; j++) {
+                if (i == j || i == 1 || i == num || j == 1 || j == num || i*2 == j || i/2 == j){
+                    stars = stars + "*";
+                } else {
+                    stars = stars + " ";
+                }
+            }
+            stars = stars + "\n";
+        }
+        return stars;
+    }
