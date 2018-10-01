@@ -793,7 +793,8 @@ Star Pattern Exercises:
 
 20.Half Diamond Star Pattern
 
-	String stars = "";
+	String halfDiamond(int num) {
+        String stars = "";
         for (int i = 1; i <= num; i++) {
             for (int j = 1; j <= i; j++) {
                 stars += "*";
@@ -801,6 +802,31 @@ Star Pattern Exercises:
             stars += "\n";
         }
         for (int i = num-1; i >= 1; i--) {
+            for (int j = 1; j <= i; j++) {
+                stars += "*";
+            }
+            stars += "\n";
+        }
+        return stars;
+    }
+
+21.Mirrored Half Diamond Star Pattern
+
+	String mirroredHalfDiamond(int num) {
+        String stars = "";
+        for (int i = 1; i <= num; i++) {
+            for (int j = i; j < num; j++) {
+                stars += " ";
+            }
+            for (int j = 1; j <= i; j++) {
+                stars += "*";
+            }
+            stars += "\n";
+        }
+        for (int i = num-1; i >= 1; i--) {
+            for (int j = i; j < num; j++) {
+                stars += " ";
+            }
             for (int j = 1; j <= i; j++) {
                 stars += "*";
             }
