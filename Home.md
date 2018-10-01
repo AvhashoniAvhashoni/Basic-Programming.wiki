@@ -16,7 +16,6 @@ Condition Exercises:
         return large;
     }
 	
-=================================================================================
 2.Find second largest number among 3 numbers
 
 	int secondLarge(int num1, int num2, int num3){
@@ -57,7 +56,6 @@ Condition Exercises:
         return secLarge;    
     }
 	
-===================================================================================
 3.Print numbers from 1 to N, But if the number is multiple of 3 then print "FIZZ" and if the number is multiple of 5 then print "BUZZ". But if the number is multiple of both 3 and 5 then print only "FIZZBUZZ".
 	
 	void print(int num){
@@ -77,7 +75,7 @@ Condition Exercises:
             }
         }
     }
-===================================================================================
+
 4.Check if a number is negative, positive or zero.
 	
 	String checkNum(int num){ 
@@ -91,7 +89,7 @@ Condition Exercises:
             }
 		}
     }
-===================================================================================
+
 5.Check if a number is even or odd
 	
 	String checkNum(int num){
@@ -101,7 +99,7 @@ Condition Exercises:
             return "Odd";
         }
     }
-===================================================================================
+
 6.Check if a year is leap year or not
 	
 	String checkYear(int year){
@@ -111,7 +109,7 @@ Condition Exercises:
             return "not a leap year";
         }
     }
-===================================================================================
+
 7.Find largest number among 7 numbers
 
 	int largest(int n1, int n2, int n3, int n4, int n5, int n6, int n7){
@@ -132,9 +130,10 @@ Condition Exercises:
         return large; 
     }
 		
-===================================================================================
+
 Iteration Exercises:
-===================================================================================
+
+
 1.Find largest number from an array of numbers
 
 	int findLargest(int arr[]){
